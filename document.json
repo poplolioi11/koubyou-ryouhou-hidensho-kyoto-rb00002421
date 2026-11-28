@@ -1,0 +1,6849 @@
+{
+  "schema": "antique-public-initial-transcription/1",
+  "offset_basis": "unicode-codepoint-0-half-open",
+  "document": {
+    "id": "KYOTO-RB00002421",
+    "title": "口病療法秘傳書",
+    "version": "0.1.0",
+    "compiler": {
+      "name": "曲宸宇",
+      "citation_name": "Chu, Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    },
+    "source": {
+      "catalog_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002421",
+      "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002421/manifest.json",
+      "manifest_sha256": "037cd0220917d8ad9c8f08231a13464320b9f36751e921ee33bf6fa065b8d492",
+      "holding": "京都大學附屬圖書館本館・富士川文庫 / Main Library, Kyoto University, Fujikawa Collection",
+      "edition": "京都大學富士川文庫藏和中寫本一冊。",
+      "image_reuse_terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse"
+    },
+    "quality_status": "ai-initial-transcription",
+    "first_pass_models": [
+      "claude-opus-5-5"
+    ],
+    "independent_collation": "not-performed",
+    "human_collation": "not-performed",
+    "publication_status": "versioned-initial-transcription",
+    "text_rights_status": "historical-text-protection-term-expired-per-cited-evidence"
+  },
+  "scope": {
+    "included_image_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "source_images_total": 23,
+    "outside_scope_image_numbers": [
+      1,
+      2,
+      22,
+      23
+    ],
+    "excluded_contemporary_marks": 0,
+    "unit_layers": {
+      "paratext": 5,
+      "body": 358,
+      "note": 8
+    },
+    "transcription_units": 371,
+    "uncertainty_records": 222,
+    "gap_records": 3
+  },
+  "pages": [
+    {
+      "id": "p003",
+      "order": 1,
+      "label": "館方影像 3",
+      "source_image_number": 3,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p3",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00003_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "5879df72da99ad8a313b4b37d03278f7d0ccc370320f8a58e8793eaa0b53f3e9",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p004",
+      "order": 2,
+      "label": "館方影像 4",
+      "source_image_number": 4,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p4",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00004_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "7148da5b5f6b2f72e332c95a1c1f4d34d28a2a8d0735cc2c7094749f0e556408",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p005",
+      "order": 3,
+      "label": "館方影像 5",
+      "source_image_number": 5,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p5",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00005_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "3d32d77700f3dc8a3bbed4e84c15dcfee78e3aeee2ee15449e25ee335777b3a8",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p006",
+      "order": 4,
+      "label": "館方影像 6",
+      "source_image_number": 6,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p6",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00006_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "2bd8cd5840269b7006b360004fa5681620d65b4a57f71290eb01abcadaa81dbc",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p007",
+      "order": 5,
+      "label": "館方影像 7",
+      "source_image_number": 7,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p7",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00007_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "88cd7be771c977e50acfaf4ce0098d9b7ed19ea77628e84d6a6207ec77dd7892",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p008",
+      "order": 6,
+      "label": "館方影像 8",
+      "source_image_number": 8,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p8",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00008_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "83fa181525f077d867605a20626848aee8a6b93c89e31c868e6e8edcaeed15df",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p009",
+      "order": 7,
+      "label": "館方影像 9",
+      "source_image_number": 9,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p9",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00009_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "2af23d6d49fa03f203055e8c74c11edad09cee9b905c88995a02f661cce0bb6a",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p010",
+      "order": 8,
+      "label": "館方影像 10",
+      "source_image_number": 10,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p10",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00010_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "0c5bb1c9dcf05fcc7138fc3e85586825ec7fa15aa4fd5186f608dfbf18e3eb8a",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p011",
+      "order": 9,
+      "label": "館方影像 11",
+      "source_image_number": 11,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p11",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00011_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "b9e50a8a34cfd62c3146b470ea5959a49237cd2eeee9ed11d65474ce4b331046",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p012",
+      "order": 10,
+      "label": "館方影像 12",
+      "source_image_number": 12,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p12",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00012_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "b0f96ba071344cd460c1335a99f049ed5ed728ab74b85ddac3d53dfe6c59ffb4",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p013",
+      "order": 11,
+      "label": "館方影像 13",
+      "source_image_number": 13,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p13",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00013_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "3b54a96211f31ad38889a7ae038ab871cb0fe67781ddb3863f476e8c49463d01",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p014",
+      "order": 12,
+      "label": "館方影像 14",
+      "source_image_number": 14,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p14",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00014_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "4a0a2662373a1993cf47c0ac4141fc2bed31983c9768da39b2e3326ca6f71e18",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p015",
+      "order": 13,
+      "label": "館方影像 15",
+      "source_image_number": 15,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p15",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00015_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "de55910306b133bdab9ca482ae21790b160b0187f816fa0cd10fe4806a71ecc9",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p016",
+      "order": 14,
+      "label": "館方影像 16",
+      "source_image_number": 16,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p16",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00016_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "7dc86d33eef72fab5362bb0a1337afd3457df0aabde5dcd171cbaafcab49b256",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p017",
+      "order": 15,
+      "label": "館方影像 17",
+      "source_image_number": 17,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p17",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00017_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "c11a9e22bcdd6c3b1aafcb4de5d233850b5745c4113635a2e444ee509e0061b6",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p018",
+      "order": 16,
+      "label": "館方影像 18",
+      "source_image_number": 18,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p18",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00018_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "baaa27466ecd4cf76125070a908e512cc4f2264de1c2ff97d2b258584bf6886d",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p019",
+      "order": 17,
+      "label": "館方影像 19",
+      "source_image_number": 19,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p19",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00019_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "c6e5afe1bf85c630a3e6e641c5d819af2c4da2cf99268f35342f1c97ef49ec73",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p020",
+      "order": 18,
+      "label": "館方影像 20",
+      "source_image_number": 20,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p20",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00020_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "80626038215cafa57683e8245ee9b8c02e1534bb3224c33f9fb4c81a990f2fa5",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    },
+    {
+      "id": "p021",
+      "order": 19,
+      "label": "館方影像 21",
+      "source_image_number": 21,
+      "source": {
+        "uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002421/canvas/p21",
+        "image_uri": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002421%2FRB00002421_00021_0.ptif/full/2000,/0/default.jpg",
+        "sha256": "21e082dbd0ef6ada0c730b51c9910e5358efec9ec606f8ce736b7db8ecb137c9",
+        "width": 2000,
+        "height": 1333
+      },
+      "coverage_state": "initial-transcribed",
+      "first_pass_model": "claude-opus-5-5",
+      "excluded_modern_mark_count": 0
+    }
+  ],
+  "units": [
+    {
+      "id": "p003-u001",
+      "order": 1,
+      "page_id": "p003",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "口病療方",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p004-u001",
+      "order": 2,
+      "page_id": "p004",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "口病療方秘傳書",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "療"
+          ],
+          "reason": "朱印壓字，墨淡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u002",
+      "order": 3,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "凡□喜怒憂思悲恐驚事之塞リ積ハ又齊結シ飲食之品",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 6,
+          "candidates": [
+            "喜怒憂思悲恐"
+          ],
+          "reason": "上端被朱印壓住，墨淡，字形不清"
+        },
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "齊",
+            "鬱"
+          ],
+          "reason": "筆畫模糊"
+        },
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "之",
+            "ノ"
+          ],
+          "reason": "小字形似"
+        }
+      ],
+      "gaps": [
+        {
+          "offset": 1,
+          "extent": "unknown",
+          "cause": "reading-unresolved",
+          "reason": "「凡」下有淡墨字，字數與字形未能確定"
+        }
+      ]
+    },
+    {
+      "id": "p004-u003",
+      "order": 4,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "酒ナトシテ□ナル時ハ内火燥ニ動キ外寒濕風濕燥ニ逢テ其病",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 4,
+          "candidates": [
+            "ナトシテ"
+          ],
+          "reason": "假名細小墨淡"
+        },
+        {
+          "offset": 11,
+          "length": 2,
+          "candidates": [
+            "火燥"
+          ],
+          "reason": "墨淡"
+        },
+        {
+          "offset": 17,
+          "length": 5,
+          "candidates": [
+            "寒濕風濕燥"
+          ],
+          "reason": "字形模糊"
+        }
+      ],
+      "gaps": [
+        {
+          "offset": 5,
+          "extent": "unknown",
+          "cause": "reading-unresolved",
+          "reason": "「テ」下的淡墨字讀不定"
+        }
+      ]
+    },
+    {
+      "id": "p004-u004",
+      "order": 5,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "色々ト成ル口ニ出ル口中ト云夫ヨリテ針灸藥ヲ往掛",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 5,
+          "candidates": [
+            "云夫ヨリテ"
+          ],
+          "reason": "墨淡，旁小假名難辨"
+        },
+        {
+          "offset": 20,
+          "length": 3,
+          "candidates": [
+            "ヲ往掛"
+          ],
+          "reason": "末字近欄尾，墨淡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u005",
+      "order": 6,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナ口傳品々深シ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "ナ",
+            "ナリ"
+          ],
+          "reason": "首字細小，或是二字連寫"
+        },
+        {
+          "offset": 3,
+          "length": 2,
+          "candidates": [
+            "品々",
+            "品ヶ"
+          ],
+          "reason": "重文號形似ヶ"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u006",
+      "order": 7,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一先ツ大事ハ病人ハ其人ニ近ヘハ様子ヲ見テ次ニ音聲ヲ聞テ病之",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 4,
+          "candidates": [
+            "ニ近ヘハ",
+            "ニ逢テハ"
+          ],
+          "reason": "墨淡字小"
+        },
+        {
+          "offset": 22,
+          "length": 3,
+          "candidates": [
+            "音聲ヲ"
+          ],
+          "reason": "筆畫模糊"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u007",
+      "order": 8,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "口ヲ學テ次ニ脈ヲ窺也ナ脈ハ極メ見脈ニ秘傳アリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 3,
+          "candidates": [
+            "口ヲ學"
+          ],
+          "reason": "欄首墨淡"
+        },
+        {
+          "offset": 8,
+          "length": 3,
+          "candidates": [
+            "窺也ナ"
+          ],
+          "reason": "字形不清"
+        },
+        {
+          "offset": 13,
+          "length": 2,
+          "candidates": [
+            "極メ",
+            "極ナ"
+          ],
+          "reason": "附近有蟲孔，墨淡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u008",
+      "order": 9,
+      "page_id": "p004",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "口病",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "病"
+          ],
+          "reason": "字較大，筆跡異於正文，似是後加標目"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u009",
+      "order": 10,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "兎角虛實ヲ見分ル事肝要也口傳",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 2,
+          "candidates": [
+            "虛實"
+          ],
+          "reason": "墨淡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p004-u010",
+      "order": 11,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一中ノ針ハ鍉ニ刺時ハ清血拔卸而ク成モ也針目不禽□",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "鍉",
+            "深"
+          ],
+          "reason": "字形不清"
+        },
+        {
+          "offset": 10,
+          "length": 8,
+          "candidates": [
+            "清血拔卸而ク成モ"
+          ],
+          "reason": "墨淡，旁注假名難辨"
+        },
+        {
+          "offset": 22,
+          "length": 1,
+          "candidates": [
+            "禽",
+            "合"
+          ],
+          "reason": "欄尾字形不清"
+        }
+      ],
+      "gaps": [
+        {
+          "offset": 23,
+          "extent": "unknown",
+          "cause": "source-illegible",
+          "reason": "欄尾有塗改或圈形墨跡，未能讀出"
+        }
+      ]
+    },
+    {
+      "id": "p004-u011",
+      "order": 12,
+      "page_id": "p004",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ血出テ不止モ也又針ヲ忌ニ鉄ハ痛ヲ生アリ品々口傳アリ病",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 5,
+          "candidates": [
+            "針ヲ忌ニ鉄"
+          ],
+          "reason": "墨淡"
+        },
+        {
+          "offset": 15,
+          "length": 3,
+          "candidates": [
+            "痛ヲ生"
+          ],
+          "reason": "字形模糊"
+        },
+        {
+          "offset": 26,
+          "length": 1,
+          "candidates": [
+            "病"
+          ],
+          "reason": "末字近下邊，文意接下葉，不補"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u001",
+      "order": 13,
+      "page_id": "p005",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "口病",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u002",
+      "order": 14,
+      "page_id": "p005",
+      "role": "paratext",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "paratext",
+      "text": "口病療方秘傳書",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u003",
+      "order": 15,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "凢一切之喜怒憂思悲恐驚ル事之塞リ積リ又鬱結シ又飲食淫",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 8,
+          "candidates": [],
+          "reason": "The seven-emotions characters are cursive, with what look like small 心 or kana mixed in between them. The ink cannot be fixed character by character, so this is a provisional reading."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u004",
+      "order": 16,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "酒ナトイマヽナル時ハ内火環ニ動キ外寒濕風濕燥ニ逢テ其病",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 6,
+          "candidates": [],
+          "reason": "The small kana are faint and squeezed together. The exact characters and whether a ノ is present are uncertain."
+        },
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "瓌"
+          ],
+          "reason": "The character shape is not clear."
+        },
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "寒ヽ"
+          ],
+          "reason": "There is a small mark after 寒. It may be a repetition mark or a kana, and has not been settled."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u005",
+      "order": 17,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "色々ト成ル口ニ出ルヲ口中ト云夫々ニヨリテ針灸藥ノ仕掛",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u006",
+      "order": 18,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ケ口傳品々深シ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "ケ",
+            "々"
+          ],
+          "reason": "The small character after 品 looks like ケ but may be a repetition mark."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u007",
+      "order": 19,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一先ツ大事ノ病人ハ其人ノ心ノ様子ヲ見テ次ニ言ヲ聞扱病之",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "之",
+            "ノ"
+          ],
+          "reason": "The character between 人 and 心 is cursive and could be either ノ or 之."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u008",
+      "order": 20,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "品ヲ尋子次ニ脉ヲ窺也手ノ脉ハ極カタシ見脉ニ秘傳アリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u009",
+      "order": 21,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "兎角虚實ヲ見分ル事肝要也口傳",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p005-u010",
+      "order": 22,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一口中ノ針ハ環ニ刺時ハ清血抜却而アタト成モノ也針目不愈或",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "口"
+          ],
+          "reason": "A worm track covers part of this character."
+        },
+        {
+          "offset": 6,
+          "length": 1,
+          "candidates": [
+            "瓌"
+          ],
+          "reason": "Same shape as 環 in the second body column; the character is uncertain."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p005-u011",
+      "order": 23,
+      "page_id": "p005",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ血出テ不止モ也又針ヲ忌ミ鉄ヲ嫌フモアリ品々口傳アリ病",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u001",
+      "order": 24,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "症ニヨリテ針灸或ハ焼カ子ヲ當テ齦ヲ下ルヿモ有リ何モ秘",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "齗"
+          ],
+          "reason": "The character has a 齒 radical, but the right-hand component is unclear."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u002",
+      "order": 25,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "傳也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u003",
+      "order": 26,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "舌之病症",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u004",
+      "order": 27,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "夫舌ハ心ノ臓ノ表ナリト云ヘ𪜈諸經皆口ニ集ル舌ノ根ハ心舌ノ兩傍",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "圧",
+            "ドモ"
+          ],
+          "reason": "The ink shows the ドモ ligature, which is shaped like 圧."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u005",
+      "order": 28,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ脾脛舌ノ本ハ肝津液兩脇ヨリ出ハ是之腎也病品々ヲ顕ス",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "胃"
+          ],
+          "reason": "The shape looks like 脛, but the text should probably read 胃. Recorded as written."
+        },
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "腋"
+          ],
+          "reason": "Has a 月 radical; the right-hand component is unclear."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u006",
+      "order": 29,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一小舌ト云ハ舌ノ下ニ小キ舌ヲ生ス療方ハ針ヲ随分浅ク",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u007",
+      "order": 30,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "引針ニツリ筋ノ脇ニ二處立ル也藥ハ本藥ニ塩消甘草",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u008",
+      "order": 31,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ加ヘ用ユ強ク病マハ藍蠟ヲ加フヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "蝋"
+          ],
+          "reason": "The 虫 radical is clear; whether the character is 蠟 or 蝋 cannot be fixed."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u009",
+      "order": 32,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一重舌ト云ハ舌ノ上ニ小キ舌ヲ生ル也針ヲ深ク不立重舌ノ兩ノ脇",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "ル",
+            "ス"
+          ],
+          "reason": "The small cursive kana after 生 cannot be fixed."
+        },
+        {
+          "offset": 27,
+          "length": 1,
+          "candidates": [
+            "ノ",
+            "ニ",
+            "ヽ"
+          ],
+          "reason": "The small mark after 兩 is unclear."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u010",
+      "order": 33,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ニヨセテ針ヲ立ル藥ハ本藥ニ塩硝甘草ヲ加ヘ用痛強ハ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "ル",
+            "ス"
+          ],
+          "reason": "The small cursive kana after 立 has the same shape as the one after 生 in the previous column."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u011",
+      "order": 34,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "藍蠟ヲ加可シ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "蝋"
+          ],
+          "reason": "Same character as 蠟 in the earlier column; there is a worm track beside it."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u012",
+      "order": 35,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一輪舌ト云ハ舌ノ下廻リニウスク出來ルモノ也コレハ檜ノ板ヲスケ針ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u013",
+      "order": 36,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ四所程モタチ切ル藥ハ本藥ニ塩消甘草ヲ加ヘ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u014",
+      "order": 37,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一大舌ト云ハ舌大キニ成也針ヲ三四ケ所モスル之尤引針ニスル也本",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 2,
+          "candidates": [],
+          "reason": "The two characters after モスル are cursive and run together. The reading 之尤 is provisional."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u015",
+      "order": 38,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "藥ニ塩硝甘草ヲ加ヘ用針ハ随分浅クスル也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u016",
+      "order": 39,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一長舌ハ舌長ク出テ不入モ也難治ノモノ也針ヲスルニハ引針ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u017",
+      "order": 40,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "浅ク立本藥ニ塩硝甘草鏡草霜ヲ加ヲ用萆麻子ニ炙",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "草",
+            "萆"
+          ],
+          "reason": "The 艹 radical is clear, but the lower part cannot be told apart."
+        },
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "炙",
+            "灸",
+            "炭"
+          ],
+          "reason": "The last character of the column is cursive and was not settled."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p006-u018",
+      "order": 41,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ付鼻ニ嗅スル也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u019",
+      "order": 42,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一牛舌ト云ハ舌青黒ク牛ノ舌ノ色ノ如ク成ル也針ヲ處々ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u020",
+      "order": 43,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "シテ本藥ニ塩硝甘草鏡草ヲ入用熱アラハ辰砂荊芥薄",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u021",
+      "order": 44,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荷ヲ加用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p006-u022",
+      "order": 45,
+      "page_id": "p006",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一木舌トハ舌スクミ木ノ如ク成也稀成病也針ヲシテ本藥ニ塩",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "本"
+          ],
+          "reason": "The ink looks close to 本; the reading 木 is provisional."
+        },
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "ナル"
+          ],
+          "reason": "The character after 稀 is shaped like 成 but may be the kana ナル."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u001",
+      "order": 46,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "硝甘草ヲ加ヘ用也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u002",
+      "order": 47,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一紫舌トハ舌紫色ニ成也腐リ付時ハ療治難成モノ也針ヲシテ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u003",
+      "order": 48,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "本薬ニ塩硝ヲタクサンニ加ヘ用ヘシ勿論甘草ヲモ如常加",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u004",
+      "order": 49,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌皺トハ舌ニテモ齦ニテモ穴明キ血出ル也本薬ニ生ノ鏡草ノ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "皺",
+            "皴"
+          ],
+          "reason": "草書字形近皺、皴之間"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u005",
+      "order": 50,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "粉ヲ加最塩硝甘草ヲモ用ユ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "最"
+          ],
+          "reason": "草書字形不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u006",
+      "order": 51,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌穴ト云ハ舌或ハ齦ニテモ豆ノ粒程ニ腫レ後ニ穴明色愈テモ度",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 24,
+          "length": 1,
+          "candidates": [
+            "色",
+            "也"
+          ],
+          "reason": "字形不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u007",
+      "order": 52,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "々穴アク古キ穴リ膿血出ルモノ也是又モ本薬ニ塩硝大甘草",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 4,
+          "candidates": [
+            "古キ穴リ",
+            "舌ニ平リ"
+          ],
+          "reason": "草書連筆，判讀未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u008",
+      "order": 53,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "小入用針ハ穴ノ肉ニカケ上ヘ下ヘハ子切リ右薬ヲ付ル也灸大",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u009",
+      "order": 54,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "方モ有リ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u010",
+      "order": 55,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌ヲ焼タルニハ本薬ニ塩硝甘草ヲ加ヘ可用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u011",
+      "order": 56,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一白胎是ハ多ク小児ニアル事也舌ニ薬ヲスリ名如クハ白成也薬",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 20,
+          "length": 1,
+          "candidates": [
+            "名",
+            "各"
+          ],
+          "reason": "字形近名、各"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u012",
+      "order": 57,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ハ 白礬 天南星",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u013",
+      "order": 58,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右二味細末シテヨクヽスリ合セ糊ニ合セ紙ニテ足之ノ裏ニ付置之",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 1,
+          "candidates": [
+            "足",
+            "包"
+          ],
+          "reason": "草書字形不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p007-u014",
+      "order": 59,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又方 檳榔子生",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u015",
+      "order": 60,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉ニシテ舌ニヌル也是ニテ不愈時ハ香色ニ炒リ甘草少加テ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u016",
+      "order": 61,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "可用妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u017",
+      "order": 62,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又右ノ薬ニテ無験ハ 白朮黒焼大 人参同大 軽粉中",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u018",
+      "order": 63,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "塩硝小 甘草小",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u019",
+      "order": 64,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右一ツニ合シ焼塩ニテ菊ノ葉ノ汁ヲモミ出シ和カニ煉リ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u020",
+      "order": 65,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "合セ鳥ノ羽ニテ付ル也大人ニハ塩多ク用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u021",
+      "order": 66,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一切レ舌ト云ハ舌横ニモ竪ニモ切也大切ナル物也本薬ニ塩消大",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p007-u022",
+      "order": 67,
+      "page_id": "p007",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "甘草小加ヘ用強ク痛ニハ藍蝋ヲ加ヘ早ク療治スヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 2,
+          "candidates": [
+            "藍蝋"
+          ],
+          "reason": "二字草書判讀不確"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u001",
+      "order": 68,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌瘡トハ指ニテ目ヲシタル如ク出来座取テ内クボナル物也本薬ニ塩",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "目"
+          ],
+          "reason": "字形小而模糊，旁有小字ヲ"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u002",
+      "order": 69,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ硝大 甘草小加可用 灸治其外口傳有",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 7,
+          "candidates": [],
+          "reason": "雙行小註，依右行先、左行後併錄"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u003",
+      "order": 70,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一捲舌ト云ハ舌縮テ不出大事ノ物也療治無用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "事",
+            "支"
+          ],
+          "reason": "草書省筆，字形近支"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u004",
+      "order": 71,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌忽チ延出テ不入ニハ 草麻子ノ粉",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u005",
+      "order": 72,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右紙ニ巻込火ヲ付ケ舌□ル也ヨタレ出テヤカテ舌入又フト延出",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "ニ煙",
+            "カヽ"
+          ],
+          "reason": "小字連筆，可辨筆畫但讀不定，字數亦不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u006",
+      "order": 73,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ不入ニハ龍骨ヲ舌ノ上下ニ塗テ妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u007",
+      "order": 74,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌ノ疵血出テ不止 蒲黄 杏仁各等分 硼砂",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u008",
+      "order": 75,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "少 右蜜ニテ煉合セ可付鍋墨ヲ酢ニテ煉リ舌ノ上下ニヌリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u009",
+      "order": 76,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テモヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u010",
+      "order": 77,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一口舌ニ瘡出夥シク痛腫ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u011",
+      "order": 78,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄柏散 黄連 黄栢 黄芩 山梔子",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u012",
+      "order": 79,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "細辛 乾薑各等分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u013",
+      "order": 80,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右白水ニテ漱キ粉薬ニシテ付ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u014",
+      "order": 81,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一舌縦横ニ破レタルニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u015",
+      "order": 82,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "梅花散 梅干肉黒焼 白礬各等分 右粉ニシテ塗テ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u016",
+      "order": 83,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u017",
+      "order": 84,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又方",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u018",
+      "order": 85,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "蒲黄一匁 枯礬三分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "枯",
+            "白",
+            "焼"
+          ],
+          "reason": "礬上一字草書，字形不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u019",
+      "order": 86,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉薬ニシテ塗テ妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u020",
+      "order": 87,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "唇之病症",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p008-u021",
+      "order": 88,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "夫唇ハ胃ノ主ル所也病人虚シテ血少キ時ハ唇ニ色ナシ気欝上",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "胃",
+            "脾"
+          ],
+          "reason": "字書作田月上下相疊"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p008-u022",
+      "order": 89,
+      "page_id": "p008",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "焦ニ熱アル時ハ唇ニ瘡ヲ生ス強キヲ唇風トモケンシトモ云モノアリ脾",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u001",
+      "order": 90,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "之藏熱アレハ燥ク強熱アレハ皴ム中寒ノ時ハ唇縮風觸ル時ハ唇",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "皺"
+          ],
+          "reason": "草書字形，皴或皺未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u002",
+      "order": 91,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "振フモノ也療治夫ニ口傳アリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "大",
+            "ハ"
+          ],
+          "reason": "字形小而略草，辨不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u003",
+      "order": 92,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "唇痛ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u004",
+      "order": 93,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "忍冬ノ葉大　黄連小",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "ゝ",
+            "ハ"
+          ],
+          "reason": "冬字下的小字形狀不明"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u005",
+      "order": 94,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉薬ニシテソロ〳〵スリテヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u006",
+      "order": 95,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一唇痛腮迄赤クタヾレタニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u007",
+      "order": 96,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "小茴香生",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u008",
+      "order": 97,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右汁ヲモミ出シ塗テ妙也粉ニシテ付ルモヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u009",
+      "order": 98,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一唇ニ松カサノ如ナル物出来ル㕝又有白水ヲアタヽメ度々洗本薬ニ塩硝",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u010",
+      "order": 99,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "甘草加ヘ付也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "井"
+          ],
+          "reason": "字形近井，依卷內「甘草」通例作甘"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u011",
+      "order": 100,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "口之病症",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u012",
+      "order": 101,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "夫口ハ脾藏ノ主ル所也熱ヨリ起ル病ハ冷物ヲ嫌フ寒ヨリ発ル煩ハ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u013",
+      "order": 102,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "アツキ物ヲ嫌フ腸胃ニ風アル病ハ風ヲ恐ル胃中ニ虚熱アレハ蝕",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u014",
+      "order": 103,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "也口ノシハハユク覚ルハ寒也酸ハ胃中ノ積熱也口淡ク味ナキハ虚之",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 29,
+          "length": 1,
+          "candidates": [
+            "也"
+          ],
+          "reason": "欄末字形近之，也或之未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u015",
+      "order": 104,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一鵞口ト云ハ口中ヨリ腮ニカケ赤ク爛ル也小児ニ多ク有㕝也口傳",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u016",
+      "order": 105,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "薬ハ前ニ記ス菊葉ニ塩硝ヲ加ヘ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u017",
+      "order": 106,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一撮口ト云ハ出生ノ子七夜ノ内ニアリ乳汁ヲ不呑或笑フ如ク或ハ泣也急",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u018",
+      "order": 107,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ニ口中ヲ見ルヘシ齦ニ粟粒程ニ白キ物アリ上腮カ頬ニアル㕝モアリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u019",
+      "order": 108,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "絹ヲ指ニ巻キ拭針ノ早クキリ取ヘシ手口之ノ巻モキアタヽメ臍下ニ灸ヲ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "ニテ"
+          ],
+          "reason": "針字下的小字草書，辨不定"
+        },
+        {
+          "offset": 17,
+          "length": 6,
+          "candidates": [
+            "足ヲ巻キ"
+          ],
+          "reason": "這一段草書連筆，字數與字形都未能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u020",
+      "order": 109,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "スヘシ泣聲シワカシ魚口ノ如ク見ユルニ至テハ万ニ一生モナシ薬ハ菊葉",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "レ"
+          ],
+          "reason": "小假名字形不明"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p009-u021",
+      "order": 110,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ用口傳有リ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u022",
+      "order": 111,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一撮口ハ胎気挾熱ニヨツテ風邪入臍毒心脾ノ経ニ流ル故ニ舌縮ミ唇青ク",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u023",
+      "order": 112,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "聚口啼聲不出ト",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p009-u024",
+      "order": 113,
+      "page_id": "p009",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一口中一切ニ用第一膿潰久敷不愈者ニヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u001",
+      "order": 114,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "効黄ハ散　黄連　細辛ノ各等分　古礬少",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [],
+          "reason": "黄字下有小字形，是否為ハ未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u002",
+      "order": 115,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉薬ニシテ塗テヨシ又紫ニ且ヲ加フモヨシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 3,
+          "candidates": [],
+          "reason": "藥名草書，字形辨不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u003",
+      "order": 116,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又緑袍散　黄栢両　青黛ニ匁　明礬ニ匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "一両"
+          ],
+          "reason": "未見到兩字前的數字，字形不明"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u004",
+      "order": 117,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右白水ニテ漱塗テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u005",
+      "order": 118,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一口中爛タルニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u006",
+      "order": 119,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "辰砂散　辰砂霜　小豆粉　蒲黄各等分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u007",
+      "order": 120,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉薬ニシテヌリテヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u008",
+      "order": 121,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "牙齦之病症",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u009",
+      "order": 122,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "夫歯ハ骨ノ餘也上齦ハ陽明大腸経也下齦ハ陽明胃経也此故ニ胃",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u010",
+      "order": 123,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "中ニ病アレハ齦歯悩ム齗ニ上中下症アリ歯ニ善悪ノ差別アリ能々",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u011",
+      "order": 124,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "見分ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u012",
+      "order": 125,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "牙宣ト云ハ齦ノタイ目ヨリ血出ル也後ニ肉ヘリ色変シ歯痛ニ成時ハ大",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 2,
+          "candidates": [
+            "合"
+          ],
+          "reason": "小字草書，是假名兩字還是一個漢字未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u013",
+      "order": 126,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "㕝也療治ハ本薬ニ明礬焼返塩硝甘草ヲ加ヘ用歯痛ニ成タラハ本",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u014",
+      "order": 127,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "薬ニ茄子ノ香ノ物三年ニ成ヲ黒焼ニシ少加ヘ塩硝大甘草ヲ加フ夫ニテ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 22,
+          "length": 1,
+          "candidates": [],
+          "reason": "字形近大，文字辨不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u015",
+      "order": 128,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モ不癒ハ六月土用ノ内ニ左ニマカリ死スル蚯蚓ヲ黒焼ニシテ加ヘ用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u016",
+      "order": 129,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一宣露ト云ハ齦ノ肉ハナレ血出ル也本薬ニ明礬焼返シ鏡草黒焼塩",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u017",
+      "order": 130,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "硝甘草ヲ加用ヘシ然レハ齦ノ肉上リ過ル㕝アリ其時ハ焼金ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u018",
+      "order": 131,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "當平時ニナス也口傳アリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u019",
+      "order": 132,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "等",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [],
+          "reason": "單字獨立寫在欄頭高處，與鄰欄的讀序關係未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u020",
+      "order": 133,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一龒歯ト云ハ時ナラヌ歯ノ生ル㕝也強痛者也指ニテ押テコハキ所ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "齲",
+            "襲"
+          ],
+          "reason": "字形近龒，辨不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u021",
+      "order": 134,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "針ヲ此深ク立本薬ニ塩硝甘草ヲ加用強痛ニハ藍蠟ヲ可加",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [],
+          "reason": "字形近此，辨不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p010-u022",
+      "order": 135,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一筋歯ハ強歯痛也痛歯ノ両脇ノ針ニテ三所程タチ切テ本薬ニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p010-u023",
+      "order": 136,
+      "page_id": "p010",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "塩硝甘草鏡草霜ヲ加ヘ用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u001",
+      "order": 137,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一齒病ト云ハ齦腫痛也腫タル所ニ針ヲシテ本藥ニ塩硝甘草ヲ加可",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 24,
+          "length": 1,
+          "candidates": [
+            "甘",
+            "丹"
+          ],
+          "reason": "字形近丹、井，依藥名暫讀甘"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u002",
+      "order": 138,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "用強痛ニハ藍蠟ヲ加フ痒ク成リ色紫ニ變シ漸々ニ惡敷成モノ也齒",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 3,
+          "candidates": [
+            "紫ニ變"
+          ],
+          "reason": "細字擠寫，筆畫不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u003",
+      "order": 139,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "疳ノ下地也早ク療治スヘシ齒疳ト云ハ齒ノ洛也走馬下疳ノ上焦ノ濕熱也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "疳",
+            "痫"
+          ],
+          "reason": "疒部內筆畫草略"
+        },
+        {
+          "offset": 19,
+          "length": 1,
+          "candidates": [
+            "洛",
+            "落"
+          ],
+          "reason": "小字，偏旁不明"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u004",
+      "order": 140,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一齒疳之茶　蓮葉　藍蠟各三両　石膏一両",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "茶",
+            "藥"
+          ],
+          "reason": "藥字略體，形近茶"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u005",
+      "order": 141,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉藥ニスヘシ也齦ニ針ヲシテ塗テヨシ是ニテ不治時ハ三年モナル味噌",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u006",
+      "order": 142,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "漬茄子ヲ四ツワリニシテ白粉ヲ切口ニ塗黒焼ニシテ針ノ又ハ焼金",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 24,
+          "length": 1,
+          "candidates": [
+            "ノ",
+            "ハ"
+          ],
+          "reason": "小假名筆畫簡略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u007",
+      "order": 143,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ用タル跡ニ付也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u008",
+      "order": 144,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一蝕齒ト云ハ齒ヲ虫ノ喰フ也藥方　硫黄　塩硝　煤各等分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 22,
+          "length": 1,
+          "candidates": [
+            "煤"
+          ],
+          "reason": "細字小寫，火旁右部不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u009",
+      "order": 145,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右糊ニテ大小ニ丸ノ虫齒ノ穴ニ入置也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "ノ",
+            "シ"
+          ],
+          "reason": "小假名筆畫簡略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u010",
+      "order": 146,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又方　天南星　右隨分細末ニシテ胡麻ノ油ニテ解キホ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 23,
+          "length": 1,
+          "candidates": [
+            "ホ",
+            "木"
+          ],
+          "reason": "欄末小字，形近木"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u011",
+      "order": 147,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ウレイ綿ニ浸シ痛方耳中ニ入置也痛止事又妙之",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "事",
+            "ト"
+          ],
+          "reason": "略寫字形，難以確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u012",
+      "order": 148,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又方　乳香二十目　硫黄三匁　塩硝三匁　丁子見合二十程入",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "目",
+            "匁"
+          ],
+          "reason": "小字，形近目"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u013",
+      "order": 149,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "明礬六匁隨分クモリナキヲ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u014",
+      "order": 150,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右一ツニシテ細末ニシ胡麻ノ油ニテ能煉リ水ニ入指ニテヒ子リ引ノ見",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 29,
+          "length": 1,
+          "candidates": [
+            "ノ",
+            "テ"
+          ],
+          "reason": "小假名不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u015",
+      "order": 151,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "已ニ能延時ツカウ也尤虫齒ノ穴ニ入置也夏ハ少カタク冬ニ和ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "已",
+            "ヒ"
+          ],
+          "reason": "欄首字形簡略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u016",
+      "order": 152,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "煉也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u017",
+      "order": 153,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一齒ヲ取藥　草烏頭　草蕟各一両　山椒　細辛",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 2,
+          "candidates": [
+            "草蕟",
+            "蓽茇"
+          ],
+          "reason": "上字形近草，下字為艹下發形，依所見錄寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u018",
+      "order": 154,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "各三両",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u019",
+      "order": 155,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右齦ヲ針ニテ割此茶ヲ付一夜置",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "茶",
+            "藥"
+          ],
+          "reason": "藥字略體，形近茶"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u020",
+      "order": 156,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "咽喉之病症",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 2,
+          "candidates": [
+            "病症"
+          ],
+          "reason": "字旁有紙損裂痕"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p011-u021",
+      "order": 157,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "夫咽喉ハ咽ハ後ノ方ニアリ食物是ヨリ入也喉ハ前ノ方ニ有呼吸",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u022",
+      "order": 158,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "是ヨリ出入スル也気満ル時ハ痰ト成リ核ヲ出シ或腫痛ニ閉",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p011-u023",
+      "order": 159,
+      "page_id": "p011",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "塞ル也俗咽気ト云ナリ何トナク咽喉腫痛ハ先左ノ藥可用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u001",
+      "order": 160,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "本藥中　獨活霜大　藍蠟大　塩硝中　甘草",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 17,
+          "length": 1,
+          "candidates": [
+            "甘",
+            "丹"
+          ],
+          "reason": "字形近丹、井；欄末另有一小筆似ノ，可能是小字標記，未錄"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u002",
+      "order": 161,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右二ツニシテスリ合セ度々付ヘシ不届所ハ吹入ヘシ此茶暫用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 24,
+          "length": 1,
+          "candidates": [
+            "茶",
+            "藥"
+          ],
+          "reason": "藥字略體，形近茶"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u003",
+      "order": 162,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ不應既ニ喉風ニ成タラハ　本茶大　黄連　黄芩",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "茶",
+            "藥"
+          ],
+          "reason": "藥字略體，形近茶"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u004",
+      "order": 163,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "辰砂　薄荷　荊芥　獨活霜　藍蠟帖　人參ノ霜小",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 14,
+          "length": 2,
+          "candidates": [
+            "蠟帖",
+            "膽帖",
+            "蠟蛤"
+          ],
+          "reason": "二字偏旁草略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u005",
+      "order": 164,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "塩硝中　甘草小　ウニカフル　細末ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 1,
+          "candidates": [
+            "ニ",
+            "小"
+          ],
+          "reason": "欄末小字不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u006",
+      "order": 165,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右一ツニシテ能スリ合セ付ヘシ不届所ハ吹入也度々可用此茶ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 26,
+          "length": 1,
+          "candidates": [
+            "茶",
+            "藥"
+          ],
+          "reason": "藥字略體，形近茶"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u007",
+      "order": 166,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テモ不應咽喉頬ニ腫塞リ湯水モ難通ト云ハ調礬散ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u008",
+      "order": 167,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "度々吹入ヘシ又ハ生姜汁ニテ解キ病人ヲ仰ケニナシ枕ヲヨキカケンニ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u009",
+      "order": 168,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "藥ノ能流込程ニシテ度々流シ入ヘシ通ル事又妙也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 18,
+          "length": 1,
+          "candidates": [
+            "事",
+            "ヿ"
+          ],
+          "reason": "略寫字形"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u010",
+      "order": 169,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "調礬散　明礬一両　巴豆十二粒カハヲ去",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u011",
+      "order": 170,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右明礬ヲ土器ニ入レ煮立時巴豆ヲ入レ煮立煙立止ヲサマシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 22,
+          "length": 1,
+          "candidates": [
+            "ヲ",
+            "テ"
+          ],
+          "reason": "小假名不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u012",
+      "order": 171,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "置能摺合セ用也此藥ハツヨキ藥也此藥ニテモ難愈ニハ巴豆ノ皮",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u013",
+      "order": 172,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ヲ去リ五六粒生姜二斤スリ合セ胡麻ノ油ニテユルクトキ病人ヲ仰",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "斤",
+            "片"
+          ],
+          "reason": "字形簡略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u014",
+      "order": 173,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ニナシ流シ入也又中風ニテロフクニ痰強ク閉喉俄ニツマルニ右ノ油ニテ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 3,
+          "candidates": [
+            "ロフク",
+            "口フク"
+          ],
+          "reason": "首字為片假名或漢字口，難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u015",
+      "order": 174,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "トキタル藥猶能也何レトモ見合可用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [
+            "合"
+          ],
+          "reason": "字上有紙張裂損"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u016",
+      "order": 175,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一咽喉痛ム事ナク如常ト云トモ湯水一滴モ不入五七日如是ナルハ大事",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 2,
+          "candidates": [
+            "ム事",
+            "去又"
+          ],
+          "reason": "略寫字形，難以確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u017",
+      "order": 176,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ病症也調礬散切々吹ヘシ是ニテモ不通時ハ巴豆ノ粉ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u018",
+      "order": 177,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "加ヘ一日ニ四五度ツヨク吹ヘシ夫ニテモ不應ハ巴豆ノ粉ハカリ吹ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u019",
+      "order": 178,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "此藥名舉云也巴豆ヲ粉ニシ油ヲ取事又秘事也口傳喉俄ニツマリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 2,
+          "candidates": [
+            "舉云",
+            "擧ニ"
+          ],
+          "reason": "草寫連筆，難以確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p012-u020",
+      "order": 179,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "口開キカタキ時ハ巴豆ノ粉ヲ耳カ鼻ヨリ強ク吹入也油ニテ解流",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u021",
+      "order": 180,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "入モヨシ其時ノ樣子ニ可隨",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p012-u022",
+      "order": 181,
+      "page_id": "p012",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一喉腫湯水呑ニモ痛ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u001",
+      "order": 182,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "訶子飲　訶子生　白礬　芍薬　桔梗　牛房",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u002",
+      "order": 183,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "葛粉少　人参少　口傳",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u003",
+      "order": 184,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉薬ニシテ舌ノ上ニ少宛度々置ヘシ吞込テモヨシ齒痛ニ付テ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u004",
+      "order": 185,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "モヨシ此薬妙也此薬ヲ用ハ間ニハ左ノ薬服用スヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 5,
+          "candidates": [
+            "兆薬ハ用ハ",
+            "此薬ヲ用ル"
+          ],
+          "reason": "這幾個字寫得草，影像解析度有限，「此」「ヲ」「ハ」各字都不能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u005",
+      "order": 186,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "升麻湯　薄荷　荊芥　桔梗　牛房子　升麻",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u006",
+      "order": 187,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "加利勤絡等　甘草少　右加常煎可用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 2,
+          "candidates": [
+            "勒絡",
+            "勒"
+          ],
+          "reason": "字形草寫，不易分辨是「勤」還是「勒」；下一字「絡」也有疑問"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u007",
+      "order": 188,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一喉痺ト云ハ喉俄ニ腫閉テ自ニ息モ絶ル也針ニ秘傳アリ薬ヲ早",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 4,
+          "candidates": [
+            "自心忽ニ"
+          ],
+          "reason": "這一段字形連綿，筆畫細，讀法沒有把握"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u008",
+      "order": 189,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ク吹入ヘシ口ツクミ不開時ハ耳鼻ヨリ吹ヘシ口痺ハ熱毒也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 20,
+          "length": 1,
+          "candidates": [
+            "喉"
+          ],
+          "reason": "此字旁邊有蟲蛀裂痕，筆畫較簡，看起來像「口」，但也可能是「喉」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u009",
+      "order": 190,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "破棺散",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u010",
+      "order": 191,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "白芨一匁　千蕨霜一匁　蝸牛霜五分　桔梗一匁　訶子五分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 2,
+          "candidates": [],
+          "reason": "藥名第一、二字字形不夠清楚，「千蕨」只是暫定的讀法"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u011",
+      "order": 192,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "寒水石五分　天南星爛一匁　甘草",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "燗",
+            "爤"
+          ],
+          "reason": "偏旁看起來是火部，右半部分辨不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u012",
+      "order": 193,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右何レモヨク一ツニシテ摺合セ度々吹ヘシ口痺破レテ後痛ニハ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u013",
+      "order": 194,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "獨活黒焼白湯ニテ用テ妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u014",
+      "order": 195,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又右ノ薬ニテ不破ハ　本薬大黄連　黄芩　辰砂　薄荷",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 5,
+          "candidates": [],
+          "reason": "「本薬大黄連」是寫在欄中、字比較小的一段，字序和字形都不確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u015",
+      "order": 196,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥　獨活霜　藍蝋蛤　人参霜　塩硝中　甘草少",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 3,
+          "candidates": [],
+          "reason": "這個藥名的三個字寫得草，辨認不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u016",
+      "order": 197,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ウニカウル少",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u017",
+      "order": 198,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右度々吹入ヘシ夫ニテモ不應頬ニ腫痛湯水共ニ難通ニハ調礬",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u018",
+      "order": 199,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "散度々吹入ルヘシ用様前ニ同也生姜ノ汁ニテ吹トキ用又ハ生ノ巴豆ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 27,
+          "length": 2,
+          "candidates": [
+            "巳豆"
+          ],
+          "reason": "在欄末，字小，第一字看不清是「巴」還是「巳」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u019",
+      "order": 200,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "生姜加ヘ油ニテ鮮流入次第前ニ記如ニスヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "解"
+          ],
+          "reason": "旁邊有蟲蛀裂痕，字形可能是「鮮」也可能是「解」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u020",
+      "order": 201,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一骨鯁ト云ハ物ノ骨ヲ立ル也魚骨其外ノ物咽ニ立又ハカヽリタルニハ樸",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 31,
+          "length": 1,
+          "candidates": [
+            "榎",
+            "樸"
+          ],
+          "reason": "欄末這個字是木字旁，右半部看不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p013-u021",
+      "order": 202,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ノ實ヲ六月土用ニ取カケホシ粉ニシ用土用過",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u022",
+      "order": 203,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テモ不苦ヨク實入タルヲ取ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u023",
+      "order": 204,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右一味小キヒ一ツ程水ニテ吞也應事速也若急ニ出入セサル時ハ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p013-u024",
+      "order": 205,
+      "page_id": "p013",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "度々用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u001",
+      "order": 206,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又　茄子ノ花陰乾ニシテ水ニテ用夫ニテモ不應ハ如常煎用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u002",
+      "order": 207,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又　野ニアル白鶏頭ノ花陰乾ニシテカヤノ實ノ上皮ヲ去リ等分粉ニシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u003",
+      "order": 208,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "テ用其骨不限何ニテモ立タル物ニ用テヨシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 4,
+          "candidates": [
+            "実骨元限"
+          ],
+          "reason": "這一欄字小，又寫得連綿，「其」「不」二字的字形不能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u004",
+      "order": 209,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又　寒中擬拱ノ核黒焼ニシテ水ニテ少斗可用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 2,
+          "candidates": [],
+          "reason": "兩字都是木字旁或手字旁的果名，字形辨認不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u005",
+      "order": 210,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "又　寒中ノ柚ノ核ヲ黒焼ニシテ少斗水ニテ用ルモ有即功",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u006",
+      "order": 211,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一　銅類ノ物又ハ銭ナト喉ニカヽリタルニハ　唐砂仁ヲ濃ク",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u007",
+      "order": 212,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "煎シ用テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u008",
+      "order": 213,
+      "page_id": "p014",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "針",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u009",
+      "order": 214,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一　銅ヲ吞カヽリタルニハ　黒砂糖　赤土等分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u010",
+      "order": 215,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右大丸ニシテ吞ヘシ其針自下ル也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u011",
+      "order": 216,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "外ニ秘傳十三ヶ條",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u012",
+      "order": 217,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "口茸　頰茸　舌茸",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u013",
+      "order": 218,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "懸癰腫　喰寄不愈　白脹生",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u014",
+      "order": 219,
+      "page_id": "p014",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "咒アクモアリ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "兜"
+          ],
+          "reason": "雙行小註的首字很小，字形不清楚"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u015",
+      "order": 220,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "小児喉之疵　齒痈　馬痈",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u016",
+      "order": 221,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "喉塞不開　石咽　舌疽",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u017",
+      "order": 222,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "切レ舌",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u018",
+      "order": 223,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右十三病ハ口中療方之秘傳等爲相傳輕々敷ヲ聟ヘカラ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 20,
+          "length": 1,
+          "candidates": [
+            "努"
+          ],
+          "reason": "字形草寫，辨認不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u019",
+      "order": 224,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ス猥ニ傳フヘカラス口中ハ常ノ病ト違ヒ療治違フ時ハ不治証ト",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u020",
+      "order": 225,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ナル者又多シ口中ノ療治習ハシ人ハ先ツ前ニ記ス所ノ品々ヲ能々",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u021",
+      "order": 226,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "遂吟味仕習ヘキ也兎角ハ病人ヲ見ヤレハ数ヵ多シ猶口傳多シ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "逐"
+          ],
+          "reason": "首字寫得草，可能是「遂」也可能是「逐」"
+        },
+        {
+          "offset": 14,
+          "length": 6,
+          "candidates": [],
+          "reason": "這一段字形連綿，假名和漢字的界線不清楚"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u022",
+      "order": 227,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "口茸頰茸舌茸類功薬之方",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p014-u023",
+      "order": 228,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一麻糸ホソニ白ニ成程ニマカニヨリ白塩硝ヲ三度程引キ日ニ乾シ其",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 5,
+          "candidates": [
+            "ホソ二百ニ"
+          ],
+          "reason": "這一段小字和假名寫得連綿，讀法不定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p014-u024",
+      "order": 229,
+      "page_id": "p014",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "上ニ丹ヲ引也引様ハ紙ヲ水ニ浸シ引也右ノ糸ニテ出来物ノ根ヲ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u001",
+      "order": 230,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一夜クヒリ置也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u002",
+      "order": 231,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一白脹生ハ口中白ク成也薬ハ是モ本薬ニ塩硝甘草ト紫且ヲ加ヘ付",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 19,
+          "length": 1,
+          "candidates": [
+            "甘",
+            "井"
+          ],
+          "reason": "字形草略似井，依文意擬甘，待核"
+        },
+        {
+          "offset": 24,
+          "length": 1,
+          "candidates": [
+            "且",
+            "旦",
+            "丹"
+          ],
+          "reason": "草書字形未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u003",
+      "order": 232,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "ル也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u004",
+      "order": 233,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一懸應腫ハノト腫也本薬ニ塩硝甘草ヲ加ヘ付ル也痛時ハ藍蠟ヲ加ヘ可",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "應",
+            "癰"
+          ],
+          "reason": "字形近應，可能是癰的異寫"
+        },
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "ノ",
+            "ソ"
+          ],
+          "reason": "片假名筆畫難辨"
+        },
+        {
+          "offset": 25,
+          "length": 2,
+          "candidates": [
+            "藍蠟"
+          ],
+          "reason": "草書兩字未能確認"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u005",
+      "order": 234,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "用惣体ノ出来物膿タマル時ハ紫且ヲ加ヘベシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "且",
+            "旦",
+            "丹"
+          ],
+          "reason": "與前欄同一字形，未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u006",
+      "order": 235,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一喰寄不愈ニハ是モ本薬ニ塩硝甘草ヲ加ヘ用夫ニテ不愈ハ犀角",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 2,
+          "candidates": [],
+          "reason": "首二字草略，暫讀喰寄"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u007",
+      "order": 236,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黒焼ヲ加ヘ可用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u008",
+      "order": 237,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一小児喉ノ病是モ本薬ニ塩硝甘草加フ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u009",
+      "order": 238,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一馬痹小児ニアル㕝也大人ノ歯痹也是モ本薬ニ塩硝大甘草小加",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "痹",
+            "脾"
+          ],
+          "reason": "疒部字形未定"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "㕝",
+            "者"
+          ],
+          "reason": "小字草略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u010",
+      "order": 239,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "用ヲ難治物也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "ヲ",
+            "フ"
+          ],
+          "reason": "小假名難辨"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u011",
+      "order": 240,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一石咽ハ喉ニ石ノ如ク成モノ是モ本薬ニ塩硝甘草ヲ加ヘ付ル人万死",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 27,
+          "length": 1,
+          "candidates": [
+            "人",
+            "ハ"
+          ],
+          "reason": "欄末字形草略"
+        },
+        {
+          "offset": 28,
+          "length": 2,
+          "candidates": [
+            "万死"
+          ],
+          "reason": "欄末二字草書，未確"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u012",
+      "order": 241,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一生之物也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u013",
+      "order": 242,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "本薬 此薬口中一切ノ病ニ用法中ノ基本タルノ心ヲ以本薬ト云明",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 28,
+          "length": 1,
+          "candidates": [
+            "明",
+            "昭",
+            "名"
+          ],
+          "reason": "欄末字形未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u014",
+      "order": 243,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "加減用テ有神功",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u015",
+      "order": 244,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄栢 拾匁 乳香六匁 明礬三匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 2,
+          "candidates": [
+            "拾匁"
+          ],
+          "reason": "小字分量草略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u016",
+      "order": 245,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右三品一處ニ細末シ塩硝甘草ヲ加ヘ用口傳アリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u017",
+      "order": 246,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一煎薬 二十二方",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u018",
+      "order": 247,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "桔梗湯 苛利勒一両訶子也 白礬二匁 桔梗一両 甘草二匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "苛",
+            "訶"
+          ],
+          "reason": "字形近苛，可能是訶的異寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u019",
+      "order": 248,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右ハ喉ノ奥腫ヒ唾ヲ呑テモ痛又不腫シテ痛ニモ用テヨシ此薬",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p015-u020",
+      "order": 249,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "銷ニ包含也後ハ呑テヨシ吹薬ニモスル也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "銷"
+          ],
+          "reason": "首字草略未確"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u021",
+      "order": 250,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥散 咽喉痛風熱ニ侵サレ肺ノ藏ヲサカリ声ナト不出咽ニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "藏",
+            "臓"
+          ],
+          "reason": "字形繁複未確"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p015-u022",
+      "order": 251,
+      "page_id": "p015",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "何カ有ル様ニテ唾ヲ呑テコムニモ痛咽カタク有ルニモ妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u001",
+      "order": 252,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥二両　桔梗五両　甘草二両　右姜三片入煎用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u002",
+      "order": 253,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "妙也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u003",
+      "order": 254,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一喉ニ物有ル様ニ覚ルニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u004",
+      "order": 255,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥　桔梗　檳榔子　大黄、　人参各六分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 1,
+          "candidates": [],
+          "reason": "頓點狀筆畫，可能是原有符號，也可能是墨漬"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p016-u005",
+      "order": 256,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右如常煎度々呑テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u006",
+      "order": 257,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "通関散　喉腫痛ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u007",
+      "order": 258,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "牛房子　升麻　黄芩　木通各二両　桔梗匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 18,
+          "length": 1,
+          "candidates": [
+            "匁",
+            "一匁"
+          ],
+          "reason": "劑量小字筆畫簡略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p016-u008",
+      "order": 259,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "射干匁　角一匁　甘草",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "匁",
+            "一匁"
+          ],
+          "reason": "劑量小字筆畫簡略"
+        },
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "角",
+            "前"
+          ],
+          "reason": "字形草寫，未能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p016-u009",
+      "order": 260,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右生姜三斤入煎用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "斤",
+            "片"
+          ],
+          "reason": "字形近「斤」，但前文作「片」"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p016-u010",
+      "order": 261,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "防風湯　喉腫水呑テモ痛ニヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u011",
+      "order": 262,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "桔梗　荊芥　升麻各中　防風小　木通大",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u012",
+      "order": 263,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "當皈中　黄芪小　甘草少　白姜蚕中",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u013",
+      "order": 264,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右煎用膿アラハ牛房子大加用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u014",
+      "order": 265,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "薄苛湯　喉風并喉痛ニヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u015",
+      "order": 266,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "薄苛　桔梗　防風　獨活　細辛",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u016",
+      "order": 267,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右煎用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u017",
+      "order": 268,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄連湯　齦腫甚痛頬迄腫或ハ風寒ニ侵シ痛ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u018",
+      "order": 269,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄連三分　薄苛　荊芥　升麻　牡丹各二分　山椒一分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u019",
+      "order": 270,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "乳香一分　右煎用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u020",
+      "order": 271,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄芩湯　齦ヨリ血出ルニ用　黄芩　黄連　生地黄",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p016-u021",
+      "order": 272,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "牡丹皮　升麻　石膏各等分　右煎用又ハ含薬ニモヨシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "各"
+          ],
+          "reason": "小字草寫，字形存疑"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p016-u022",
+      "order": 273,
+      "page_id": "p016",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一齦腫口開キカタキニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u001",
+      "order": 274,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄連　黄芩　黄栢　山梔子　連翹　金銀花",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u002",
+      "order": 275,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "羌活　獨活　白蒺藜各等　甘草少",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 2,
+          "candidates": [
+            "各等"
+          ],
+          "reason": "略体の連綿字で「各等」と見られるが、字形は確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u003",
+      "order": 276,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一右煎頻ニ用ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u004",
+      "order": 277,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "冷金散　齦腫口開時ハ寒キヲ治ス",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 6,
+          "length": 2,
+          "candidates": [
+            "口開",
+            "ヲ開"
+          ],
+          "reason": "紙の汚れか折れ痕が掛かり、字形が不明瞭"
+        },
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "寒"
+          ],
+          "reason": "小書きで字形がはっきりしない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u005",
+      "order": 278,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "生地　升麻　黄連各等　牡丹皮一分　芍薬二分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 2,
+          "candidates": [
+            "各等"
+          ],
+          "reason": "略体の連綿字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u006",
+      "order": 279,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "石膏一分　右煎用ス",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u007",
+      "order": 280,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "地黄湯　小舌其外喉痛ニモヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u008",
+      "order": 281,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "當帰　地黄　川芎　紫檀　細辛　乳香　丁香",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u009",
+      "order": 282,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "白礬石膏各一　連葉霜三匁　甘草二匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 2,
+          "candidates": [
+            "石膏"
+          ],
+          "reason": "白礬の下の小字が詰まって書かれ、字形が不明瞭"
+        },
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "連",
+            "蓮"
+          ],
+          "reason": "墨跡は「連」に見えるが、本来は蓮の字かもしれない。見たとおりに記録した"
+        },
+        {
+          "offset": 15,
+          "length": 1,
+          "candidates": [
+            "二",
+            "三"
+          ],
+          "reason": "小書きの数字で、画数を確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u010",
+      "order": 283,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右細末シテ絹ニ包含ム後ハ呑テヨシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 9,
+          "length": 1,
+          "candidates": [
+            "ム"
+          ],
+          "reason": "小書きの片仮名で字形がはっきりしない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u011",
+      "order": 284,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "連翹湯　一切舌ノ痛木舌重舌紫舌等ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u012",
+      "order": 285,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黄連　山梔子　荊芥　黄芩　連翹　木通",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u013",
+      "order": 286,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "薄荷　牛蒡子各一匁　甘草五分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u014",
+      "order": 287,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右燈心二十筋加ヘ水二盃ヲ八分ニ煎用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u015",
+      "order": 288,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "治牙湯　一切歯ノ痛ヲ治ス",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u016",
+      "order": 289,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "當皈　川芎　赤芍薬　生芐　黄連　牡丹皮",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "芐"
+          ],
+          "reason": "草冠の下の字形が略されており、芐と見られる"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u017",
+      "order": 290,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "山梔子　防風　荊芥　薄荷各等　甘草少",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 2,
+          "candidates": [
+            "各等"
+          ],
+          "reason": "略体の連綿字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u018",
+      "order": 291,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右如常煎食遠ニ頻ニ可服",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "如",
+            "知"
+          ],
+          "reason": "偏と旁の字形が知にも如にも見える"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u019",
+      "order": 292,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "黒参丸　口舌ノ瘡年久不愈ヲ治ス",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u020",
+      "order": 293,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "玄参　天門冬　麦門冬各等分",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "門"
+          ],
+          "reason": "「川」に似た略体で書かれており、門の略字と見られる"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "門"
+          ],
+          "reason": "「川」に似た略体で書かれており、門の略字と見られる"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p017-u021",
+      "order": 294,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右蜜ニテ小梅程ニ丸絹ニ包含後ハ呑テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p017-u022",
+      "order": 295,
+      "page_id": "p017",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "地黄湯　虚人歯强痛ニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u001",
+      "order": 296,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "補中益気湯ニ黄連牡丹皮生地ヲ加如常煎用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u002",
+      "order": 297,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一血虚シテ発熱シ口モ唯ヒツキ痛或ハ瘡出来齦腫ツイエルニ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 4,
+          "candidates": [
+            "唯ヒツキ"
+          ],
+          "reason": "小書きが連綿しており、字形を確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u003",
+      "order": 298,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "四物湯　牡丹　黄連　防風　荊芥各等分　升麻",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u004",
+      "order": 299,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右含又呑テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u005",
+      "order": 300,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一ウガイ薬之方",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u006",
+      "order": 301,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "木通二両　朱香三分　升麻二分　露房　黄芩　黄連",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "朱",
+            "木"
+          ],
+          "reason": "上部の画に点があるように見え、朱か木か確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u007",
+      "order": 302,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "各等分　右煎シ含後ハ吐出スヘシアツ金ヲ當ル時ハ此薬度々",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u008",
+      "order": 303,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "含ヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u009",
+      "order": 304,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一筋歯ノ痛ヲ治ス含薬方",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "筋"
+          ],
+          "reason": "墨跡は筋に見えるが、竹冠の下の字形が不明瞭"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u010",
+      "order": 305,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "猿カケ莢一匁　五倍子キリツミ上皮ヲ去リ丁子各一匁甘草生匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 4,
+          "candidates": [
+            "キリツミ"
+          ],
+          "reason": "「子」の右横にある小字。割注風の位置にあり、字形が不明瞭"
+        },
+        {
+          "offset": 26,
+          "length": 2,
+          "candidates": [
+            "生匁",
+            "生一匁"
+          ],
+          "reason": "末尾の小字で、数字の有無を確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u011",
+      "order": 306,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右如常煎燒味噌カ燒塩ヲ小梅程加ヘ煎シヌルクシテ含后吐シ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u012",
+      "order": 307,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一小兒歯遅ク生ルニ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u013",
+      "order": 308,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "川芎　當皈　芍薬　熟地　山薬等分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u014",
+      "order": 309,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右熟湯ニフリ出シ度々用ヘシ丸薬煎薬ニテソロ〻用テモ可也又奇",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 13,
+          "length": 4,
+          "candidates": [
+            "丸薬煎薬"
+          ],
+          "reason": "紙の欠けか汚れの痕が掛かり、字形が乱れている"
+        },
+        {
+          "offset": 28,
+          "length": 1,
+          "candidates": [
+            "奇",
+            "竒"
+          ],
+          "reason": "欄末の大字で、字形を確定できない"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u015",
+      "order": 310,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "大補湯ニ知母黄栢ヲ加ヘ用テヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u016",
+      "order": 311,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "升麻湯　口舌タヽレ唇サケ瘡アルヲ治ス",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u017",
+      "order": 312,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "升麻　黄芩　香附子各二両　枳殻　黄栢各三分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u018",
+      "order": 313,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "半夏一分　甘草少",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u019",
+      "order": 314,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右前薬用粉薬ニシテ用ルモヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u020",
+      "order": 315,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "乳香散　口中一切ノ痛ニ用テ良シ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p018-u021",
+      "order": 316,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "乳香　白礬　紫檀各一両　丁子　細辛　生地黄各一両三匁",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 5,
+          "candidates": [
+            "各一両三匁"
+          ],
+          "reason": "欄末の小字が二行に分かれており、字形が不明瞭"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p018-u022",
+      "order": 317,
+      "page_id": "p018",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥霜一分　右細末シテ痛処ニ付ルナリ又絹ニ包含テモ可ナリ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u001",
+      "order": 318,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "赴筵散風邪虫歯晝夜忍難久痛或腮斷近腫レ或ハ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 14,
+          "length": 1,
+          "candidates": [
+            "腮"
+          ],
+          "reason": "草寫字形不完全清楚"
+        },
+        {
+          "offset": 15,
+          "length": 2,
+          "candidates": [
+            "斷近",
+            "斷迫"
+          ],
+          "reason": "連筆，第二字可能是近或迫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u002",
+      "order": 319,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "歯ウコキ鬆シク痛ヨシ惣而口中一切ニ用テ妙也姙婦ニハ忌ヘシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "鬆"
+          ],
+          "reason": "字形較複雜，筆畫不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u003",
+      "order": 320,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥良姜烏頭細辛各等分",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u004",
+      "order": 321,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右粉末ニシテ度々ヌリテ妙也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "也"
+          ],
+          "reason": "字外有圈形筆跡，可能是後加圈記"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u005",
+      "order": 322,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一姙娠ニ忌藥種巴豆薏苡仁半夏牡丹皮干",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "巴",
+            "巳"
+          ],
+          "reason": "草寫巴、巳難分"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u006",
+      "order": 323,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "姜烏頭木通蝉退丹礬芒硝牛",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 2,
+          "candidates": [
+            "丹礬"
+          ],
+          "reason": "首字草寫，未能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u007",
+      "order": 324,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "膝野葛天南星",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u008",
+      "order": 325,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右ノ外有リトイヘ𪜈荒〻如是之覺テヨシ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 8,
+          "length": 1,
+          "candidates": [
+            "𪜈",
+            "圧"
+          ],
+          "reason": "合字形，似トモ"
+        },
+        {
+          "offset": 12,
+          "length": 1,
+          "candidates": [
+            "是",
+            "此"
+          ],
+          "reason": "草寫難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u009",
+      "order": 326,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "一口病禁忌之食物酒蛤蜊蕎麥酢之物",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u010",
+      "order": 327,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "類棗柹胡瓜生蕨揚梅蒜",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "柹",
+            "梹"
+          ],
+          "reason": "偏旁右部不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u011",
+      "order": 328,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "生葱油アゲ鴈鴨鱸鯆鯏鰯蒟蒻",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "葱"
+          ],
+          "reason": "與上字擠寫"
+        },
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "鴈",
+            "鷹"
+          ],
+          "reason": "字形草略"
+        },
+        {
+          "offset": 8,
+          "length": 2,
+          "candidates": [],
+          "reason": "兩個魚旁字的右旁不能確讀"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u012",
+      "order": 329,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "雉子豆腐里芋卯其物獸類餅蒸",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 6,
+          "length": 1,
+          "candidates": [
+            "卯"
+          ],
+          "reason": "字形小而草"
+        },
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "其",
+            "并"
+          ],
+          "reason": "草寫難分"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u013",
+      "order": 330,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "物鰤鮪芥菜番椒",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "鰤"
+          ],
+          "reason": "右旁不清"
+        },
+        {
+          "offset": 3,
+          "length": 1,
+          "candidates": [
+            "芥",
+            "芋"
+          ],
+          "reason": "草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u014",
+      "order": 331,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右ハ口中一切ノ病ニ忌也病ノ軽重ヨリ指引アルヘシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u015",
+      "order": 332,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "書中之藥種制法",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u016",
+      "order": 333,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "乳香磨ヲ除細末ニシテ用白礬明礬ヲ焼返ス也紫檀鋸ニテ挽粉ニシテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "磨",
+            "箬"
+          ],
+          "reason": "小字草寫"
+        },
+        {
+          "offset": 25,
+          "length": 1,
+          "candidates": [
+            "挽",
+            "牛"
+          ],
+          "reason": "小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u017",
+      "order": 334,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "丁香其儘キサミ花ヲ去ヘシ火ヲ忌細辛土気ヲ去リキサミ火ヲ忌ム生地黄鉄ヲ忌ム只今堀出タルハ格遣ウ也",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "花"
+          ],
+          "reason": "小字不清"
+        },
+        {
+          "offset": 43,
+          "length": 1,
+          "candidates": [],
+          "reason": "小字草寫，未能確讀"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u018",
+      "order": 335,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "荊芥火ヲ忌ム穗ヲ用ユ黄連上皮ヲ去リキサミ少アブル黄栢上皮裏ノ皮モ去ル",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p019-u019",
+      "order": 336,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "古礬焼返シタルヲ云干姜水ニ三日ヒタシキザミ日ニ乾アブル上皮ヲ去ル青黛能ヲウチリヲ除テ用ユ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "古",
+            "枯"
+          ],
+          "reason": "首字草寫"
+        },
+        {
+          "offset": 34,
+          "length": 5,
+          "candidates": [],
+          "reason": "青黛下小字草寫，讀法未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u020",
+      "order": 337,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "訶利勒皮ヲ去キサム桔梗ロヅヲ去リ白水ニ浸キサム用少アブル甘草上皮ヲ去リキサム",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "利",
+            "梨"
+          ],
+          "reason": "字形較簡"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p019-u021",
+      "order": 338,
+      "page_id": "p019",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "芍藥白水浸シロヅ去鉄ヲ忌牛房子少炒用・葛根水ヲ下シテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 21,
+          "length": 3,
+          "candidates": [],
+          "reason": "葛根下小字不清"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u001",
+      "order": 339,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "人參ロヅヲ去リ薄荷陰干夏秋之間取葉用升麻白水ニ浸シ土気",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 25,
+          "length": 2,
+          "candidates": [
+            "土気"
+          ],
+          "reason": "近右邊緣的小字不清，下方是否另有字未能確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u002",
+      "order": 340,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "檳榔子其儘細辛大黄其儘キサム黄芩皮ヲ去リ酒ニ浸アブル用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 2,
+          "candidates": [
+            "細辛",
+            "細キ"
+          ],
+          "reason": "小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u003",
+      "order": 341,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "木通筋ヲ去リキサミアブリ用射干白水ニ浸日ニ干アブル用角石四五篇焼返シテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 30,
+          "length": 1,
+          "candidates": [
+            "篇",
+            "遍"
+          ],
+          "reason": "小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u004",
+      "order": 342,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "防風土気去リアブル當帰土気ヲ去ロツヲ去日ニ干キサミ焙ル黄芪ロツヲ去キサミアブル酒ノシトヲウワ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 39,
+          "length": 7,
+          "candidates": [],
+          "reason": "黄芪下小字末段草寫，讀法未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u005",
+      "order": 343,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "白姜蚕砕シ用獨活土気ヲ洗去アブル良姜焙リ用ユ但少イリテヨシ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p020-u006",
+      "order": 344,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "烏頭アツ灰中ニ埋ヤキキサミ牡丹皮鉄ヲ忌土気ヲ洗日ニ干テ心ヲ去リキサム山枡随分辛キヨイリテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 2,
+          "candidates": [],
+          "reason": "小字草寫"
+        },
+        {
+          "offset": 35,
+          "length": 1,
+          "candidates": [
+            "枡",
+            "椒"
+          ],
+          "reason": "字形難定"
+        },
+        {
+          "offset": 38,
+          "length": 3,
+          "candidates": [],
+          "reason": "小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u007",
+      "order": 345,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "山巵子皮ヲ去用石膏砕キ用連翹",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "巵",
+            "梔"
+          ],
+          "reason": "字形簡寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u008",
+      "order": 346,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "忍冬冬ニ土用葉ヲ取陰干羌活土気ヲ去リ洗キサミ焙ル白蒺藜汁ノコガルヽ程ニイリ汁ヲ除キ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 31,
+          "length": 2,
+          "candidates": [
+            "ルヽ",
+            "ル、"
+          ],
+          "reason": "疊字符號形態不確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u009",
+      "order": 347,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "蓮葉白水ニテ洗陰干ニス梅干肉焼テ用蒲黄生ニテ使フ",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p020-u010",
+      "order": 348,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "赤芍藥白芍藥ト同シ玄參火ヲ忌天門冬土気ヲ洗ロツヲ取リ心ヲ去ムシテ日ニ干",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 3,
+          "length": 3,
+          "candidates": [
+            "白芍藥"
+          ],
+          "reason": "小字草略"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u011",
+      "order": 349,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "麥門冬心ヲ去日干ス草菓皮ヲ去実ヲ取龍腦其儘用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 10,
+          "length": 1,
+          "candidates": [
+            "菓",
+            "麥"
+          ],
+          "reason": "字形難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u012",
+      "order": 350,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "杏仁皮ヲ去焙硼砂天南星炮",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p020-u013",
+      "order": 351,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "辰砂火ヲ忌小豆粉上皮ヲ去用生木香火ヲ忌土気ヲ洗ヒキサム",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p020-u014",
+      "order": 352,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "露房雨露ニサラシ取ル小茴香酒浸シ日干アブル忍冬花六月取陰干用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 6,
+          "candidates": [],
+          "reason": "露房下小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u015",
+      "order": 353,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "猿擔荕皮去干蕨黒焼ニシテ用蝸牛黒焼",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 2,
+          "candidates": [],
+          "reason": "藥名後兩字字形難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u016",
+      "order": 354,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "白芨水洗ヒ用寒水石南天葉陰干ニシテ用",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p020-u017",
+      "order": 355,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "榴皮白水浸日干アブル鉄ヲ忌香附子鉄ヲ忌皮毛ヲ去リイリテ用枳殻水ニ浸シ火ヌノ粉ヲカキ又日ニ干イリテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 34,
+          "length": 3,
+          "candidates": [],
+          "reason": "枳殻下小字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u018",
+      "order": 356,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "半夏碎生姜汁ニ三日浸シ用茄皮陰乾白鶏花六月末ニ取陰干ニシテ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 16,
+          "length": 3,
+          "candidates": [
+            "白鶏花",
+            "白鶏冠花"
+          ],
+          "reason": "藥名字數及字形未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u019",
+      "order": 357,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "カヤノ實ソヒヲ去日干用檳榔核黒焼砂仁炒用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 2,
+          "candidates": [],
+          "reason": "小字草寫"
+        },
+        {
+          "offset": 11,
+          "length": 2,
+          "candidates": [
+            "檳榔",
+            "橄欖"
+          ],
+          "reason": "藥名字形難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u020",
+      "order": 358,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "硫黄水干用塩硝煨煤舗ヲ去リ上下其儘用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "煨",
+            "煆"
+          ],
+          "reason": "小字"
+        },
+        {
+          "offset": 8,
+          "length": 2,
+          "candidates": [],
+          "reason": "下層藥名字形難定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u021",
+      "order": 359,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "茄子古味噌漬ノ本ニ此稜用白粉用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 6,
+          "length": 5,
+          "candidates": [],
+          "reason": "小字草寫，讀法未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p020-u022",
+      "order": 360,
+      "page_id": "p020",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "巴豆両方トカリタルハ大毒有カラヲ去リ毒ヲ去リ用草烏頭炮用草發湯ニテヨク洗",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 21,
+          "candidates": [],
+          "reason": "巴豆下雙行小字細密草寫，多字未定"
+        },
+        {
+          "offset": 28,
+          "length": 2,
+          "candidates": [
+            "草發",
+            "蓽茇"
+          ],
+          "reason": "藥名字形難定，旁有墨團"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u001",
+      "order": 361,
+      "page_id": "p021",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "知母陳皮・白朮",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [],
+          "reason": "白朮前有一小墨點，按所見記為・，未確定是不是有意的圈點"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u002",
+      "order": 362,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "鉄ヲ忌皮毛ヲ去少酒浸テ揃",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 7,
+          "length": 1,
+          "candidates": [
+            "少",
+            "リ"
+          ],
+          "reason": "知母下雙行小註，左行首字草寫，難以確定"
+        },
+        {
+          "offset": 11,
+          "length": 1,
+          "candidates": [
+            "揃",
+            "用"
+          ],
+          "reason": "末字草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u003",
+      "order": 363,
+      "page_id": "p021",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "當皈柴胡川芎",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p021-u004",
+      "order": 364,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "ヨクアラヒ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 4,
+          "length": 1,
+          "candidates": [
+            "ヒ",
+            "リ"
+          ],
+          "reason": "當皈下小註，假名草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u005",
+      "order": 365,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "土気ヲ洗干シテ用ユ火ヲ忌",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    },
+    {
+      "id": "p021-u006",
+      "order": 366,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "ロヲ去火ヲ忌",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 1,
+          "candidates": [
+            "ロ",
+            "芦"
+          ],
+          "reason": "川芎下小註首字簡筆，可能是略字"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u007",
+      "order": 367,
+      "page_id": "p021",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "熟地鏡草",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 2,
+          "length": 1,
+          "candidates": [
+            "鏡"
+          ],
+          "reason": "字形近「鏡」，但藥名不明，仍以墨跡錄出"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u008",
+      "order": 368,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "製ハ生地ナト同シ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 1,
+          "length": 1,
+          "candidates": [
+            "ハ",
+            "衣"
+          ],
+          "reason": "熟地下雙行小註，草寫"
+        },
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "ト",
+            "ド"
+          ],
+          "reason": "草寫"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u009",
+      "order": 369,
+      "page_id": "p021",
+      "role": "note",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "note",
+      "text": "コカヲ去リヘハ六月土用ニ干シテ黒炒又ハ生ニテモ用",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 0,
+          "length": 7,
+          "candidates": [],
+          "reason": "草下雙行小註，右行起首幾個假名草寫細小，讀法未定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u010",
+      "order": 370,
+      "page_id": "p021",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "右藥種ノ製表ハ薬方ニヨリテ違フ也當流ニハ如此製ニテ",
+      "bbox": null,
+      "uncertainties": [
+        {
+          "offset": 5,
+          "length": 1,
+          "candidates": [
+            "表",
+            "法"
+          ],
+          "reason": "字形近「表」，未確定"
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "id": "p021-u011",
+      "order": 371,
+      "page_id": "p021",
+      "role": "body",
+      "review_status": "ai-initial-unreviewed",
+      "layer": "body",
+      "text": "用也通例ニハ用ヒ難シト可心得也",
+      "bbox": null,
+      "uncertainties": [],
+      "gaps": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "《口病療法秘傳書》影像轉錄初錄",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Chu, Chen-Yu",
+      "orcid": "0009-0003-9738-6914"
+    }
+  ],
+  "description": "<p>本冊記載口舌病證、辨診、針灸及用藥等內容，保留和漢混寫及傳授用語，可供口腔醫學史與口科知識傳承研究。</p><p>A Japanese manuscript on oral and tongue disorders, diagnosis, acupuncture and remedies, documenting historical transmission of oral medicine.</p><p>京都大學富士川文庫藏和中寫本一冊。本版納入第 3–21 幅，共 19 幅，館方來源合計 23 幅。第 1–2、22–23 幅在本版範圍之外。</p><p>原答保留 371 個文字單位、222 筆疑讀與 3 筆缺口。本版排除館藏後加標記 0 個單位。 AI 初錄、人工未校。</p><p>京都大學依其公開政策，在確認原資料的著作權保護期屆滿後才提供數位影像。本版發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "keywords": [
+    "口病療法秘傳書",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "日本醫學史",
+    "口科",
+    "口舌病證",
+    "針灸史",
+    "history of Japanese medicine",
+    "history of oral medicine",
+    "history of acupuncture",
+    "medical manuscripts"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002421",
+      "scheme": "url",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/koubyou-ryouhou-hidensho-kyoto-rb00002421/releases/tag/v0.1.0",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "license": "cc-by-4.0"
+}
