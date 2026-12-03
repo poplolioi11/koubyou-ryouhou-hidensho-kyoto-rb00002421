@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《口病療法秘傳書》影像轉錄初錄",
+  "title": "口病療法秘傳書(京都大學 RB00002421,寫本)轉錄 / Kōbyō ryōhō hidensho [Japanese Manuscript on Oral Disorders]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,20 +13,39 @@
     }
   ],
   "keywords": [
-    "口病療法秘傳書",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
-    "口科",
+    "History of Japanese Medicine",
+    "口腔醫學史",
+    "History of Oral Medicine",
     "口舌病證",
-    "針灸史",
-    "history of Japanese medicine",
-    "history of oral medicine",
-    "history of acupuncture",
-    "medical manuscripts"
+    "Historical Oral Disorders",
+    "口病療法秘傳書",
+    "Kōbyō ryōhō hidensho",
+    "RB00002421",
+    "Medical manuscripts",
+    "醫學寫本",
+    "History of diagnosis",
+    "診斷史",
+    "History of dentistry",
+    "齒科史",
+    "牙科",
+    "Dentistry",
+    "針灸",
+    "Acupuncture",
+    "日本醫學",
+    "Japanese medicine",
+    "齒科"
   ],
   "url": "https://github.com/poplolioi11/koubyou-ryouhou-hidensho-kyoto-rb00002421",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24633170",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24633169",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }
