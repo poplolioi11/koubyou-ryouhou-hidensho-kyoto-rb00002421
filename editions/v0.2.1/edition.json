@@ -1,0 +1,17 @@
+{
+  "title": "口病療法秘傳書",
+  "series": "10.5281/zenodo.24633169",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812284",
+  "source_zip_sha256": "c4b50413a23c5bc5d8f37d12a1739bed61d03901090e9f031c7b9165f9bdd643",
+  "source_document_sha256": "3dfa3ff7d8d7b2fc0553f7906dd92cf17fa2f8f475e2601ff9fad33d24d7f272",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 1,
+  "units": 483,
+  "pages": 23,
+  "characters": 6914
+}
